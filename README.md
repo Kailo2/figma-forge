@@ -1,6 +1,6 @@
 # Figma Forge
 
-**Drop one HTML file. Take the whole Figma file.**
+**Drop one HTML page. Take the whole Figma file.**
 
 Figma Forge turns a single HTML page into a complete, structured Figma handoff, measured in your browser.
 
@@ -38,30 +38,36 @@ Nothing is uploaded. The analysis runs locally in your browser, with no trackers
 | HTML board | Standalone delivery board |
 | PDF | Delivery document |
 
-Plus a studio canvas for multi-page boards, move and resize guides, and a component market with 105 ready blocks. Bilingual: English and Persian.
+Plus a studio canvas for multi-page boards: prototype links, comments, share links, 30-day version history, components and a library, Inspect, a whiteboard, PNG/SVG/PDF export, API pages, a device lab and build-from-scratch. And a component market with **105 ready blocks in 17 categories**, each with its own access code and a search box. Bilingual: English and Persian.
 
 ## Pricing
 
-| Plan | Price | Seats |
-| --- | --- | --- |
-| Free | 2 hours at signup, no card | 1 |
-| Solo | $12/month | 1 |
-| Studio | $24/month | 5 |
-| Agency | $49/month | 20 |
-| Enterprise | Custom | Custom |
+Monthly prices are **50% off** at launch. Yearly is **20% off**. One account per email.
 
-Free time: 2 hours at signup, +1 hour for each invited friend, and free days for a confirmed bug report. The trial runs on your own HTML and shows the first two board sections; all exports unlock on a paid plan.
+| Plan | Price | API pages | Calls | Blocks | History |
+| --- | --- | --- | --- | --- | --- |
+| Free trial | 2 hours at signup, no card | - | 5 | 1 | - |
+| Solo | ~~$12~~ **$6/month** | 5 | 3,000/month, 500/day | 95 of 105 | 20 days |
+| Studio | ~~$24~~ **$12/month** | 12 | 15,000/month, 2,000/day | All 105 | 40 days |
+| Agency | ~~$49~~ **$25/month** | Unlimited | 25,000/month, 5,000/day | All 105 | 180 days |
+| Enterprise | Custom | Unlimited | Unlimited | All 105 | Unlimited |
+
+Add-on modules are 50% off too: full block pack $10, motion pack $4, API pack (+5 pages, +5,000 calls) $4, API data $3, branded board $2, 90-day history $2.
+
+The trial runs on your own HTML and shows the first board sections; all exports unlock on a paid plan. The last save of every project is always kept, older versions follow the plan limits.
 
 ## Links
 
 - Website: https://figmaforge.kesug.com
 - Start free: https://figmaforge.kesug.com/auth?mode=signup
 - Try the trial: https://figmaforge.kesug.com/trial
-- Blog post: https://dev.to/figmaforgehq/i-built-an-html-to-figma-handoff-tool-and-it-might-save-your-sunday-266l
+- Blog post: https://dev.to/figmaforgehq/i-cut-my-html-to-figma-tool-to-half-price-because-nobody-pays-full-price-for-a-one-person-product-2hn
 
 ## About this repository
 
 This is the public home for Figma Forge news, demos, roadmap and feedback. The product is closed source, so this repository contains no application code. Please use Issues for bug reports and feature requests.
+
+Built and run by one founder.
 
 ![Figma Forge screenshot](https://figmaforge.kesug.com/assets/app-top.png)
 
